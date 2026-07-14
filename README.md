@@ -4,7 +4,7 @@
 
 I'm a Software Engineer passionate about building practical, scalable, and user-focused applications. I enjoy working across frontend and backend development, building REST APIs, integrating databases, and solving real-world engineering problems.
 
-Currently, I'm working with **React.js, Node.js, Express.js, JavaScript, Java, MongoDB, and Asterisk PBX systems**, while continuously improving my full-stack development and backend engineering skills.
+Currently, I'm working with **React.js, Node.js, Express.js, JavaScript, MongoDB, and Asterisk PBX systems**, while continuously improving my full-stack development and backend engineering skills.
 
 ## 🚀 About Me
 
@@ -55,7 +55,7 @@ A full-stack complaint management platform designed to streamline the process of
 
 **Key Features:** JWT authentication, role-based authorization, complaint lifecycle tracking, comments, status history, authority management, and reporting.
 
-**Tech Stack:** React.js, Node.js, Express.js, MongoDB, REST APIs, JWT
+**Tech Stack:** Python, Django, React.js, Firebase,REST APIs, JWT
 
 ---
 
