@@ -41,29 +41,48 @@ Currently, I'm working with **React.js, Node.js, Express.js, JavaScript, Java, M
 
 ## 📌 Featured Projects
 
-### 🚗 RideMate
+### 🚗 RideMate – Ride Connect & Save
+A ride-sharing platform designed to help users connect with suitable travel partners, coordinate rides, and reduce travel costs through ride sharing. The platform focuses on making shared travel more convenient and accessible through a structured ride management system.
 
-A college ride-sharing platform designed for verified students to find travel partners, coordinate rides, and split travel costs.
+**Key Features:** Ride creation and discovery, user authentication, ride coordination, and travel cost sharing.
 
-**Tech Stack:** React.js, Node.js, Express.js, Firebase, Google Maps API
+**Tech Stack:** Python, Django, React.js, Firebase, Google Maps API
 
-### 📞 PBX Management System
+---
 
-Working on features for managing and monitoring PBX systems, including call routing, SIP configurations, access control, and backend integrations.
+### 📝 Complaint Management System
+A full-stack complaint management platform designed to streamline the process of reporting, tracking, and resolving complaints. The system provides separate workflows for users, authorities, and administrators through role-based access control.
 
-**Technologies:** React.js, Node.js, REST APIs, Asterisk PBX, SIP
+**Key Features:** JWT authentication, role-based authorization, complaint lifecycle tracking, comments, status history, authority management, and reporting.
+
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB, REST APIs, JWT
+
+---
+
+### 👥 Team Task Manager
+A full-stack task management application built to help teams organize their work and manage tasks efficiently. The platform enables users to create, assign, update, and track tasks through a centralized system.
+
+**Key Features:** Task creation and assignment, task status tracking, team management, authentication, and dashboard-based workflow management.
+
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB, JavaScript
+
+---
+
+### 📞 PBX Management & Monitoring System
+A real-world telecommunications management system focused on managing and monitoring PBX operations. The project involves frontend and backend development for call management, routing configurations, access control, and integration with Asterisk-based communication systems.
+
+**Key Features:** SIP management, inbound and outbound call routing, call monitoring, call detail records, access control, IP management, and REST API integrations.
+
+**Tech Stack:** React.js, Node.js, Express.js, REST APIs, Asterisk PBX, SIP, VoIP
+
+---
 
 ### 🤖 Face Recognition Attendance System
+An automated attendance management system that uses facial recognition to identify individuals and record attendance. The system reduces manual attendance work by combining computer vision with database-based record management.
 
-An automated attendance system that uses face recognition technology to record and manage attendance.
+**Key Features:** Face detection and recognition, automated attendance recording, user data management, and attendance history.
 
 **Tech Stack:** Python, OpenCV, MySQL
-
-### 💳 Credit Card Fraud Detection
-
-A machine learning-based system designed to identify potentially fraudulent credit card transactions.
-
-**Tech Stack:** Python, Scikit-learn, TensorFlow, Pandas, NumPy
 
 ## 📊 GitHub Stats
 
