@@ -37,7 +37,7 @@ Currently, I'm working with **React.js, Node.js, Express.js, JavaScript, MongoDB
 
 ### 🔧 Tools & Technologies
 
-`Git` `GitHub` `VS Code` `Postman` `REST APIs` `JWT` `Asterisk PBX` `SIP`
+`Git` `GitHub` `VS Code` `Postman` `REST APIs` `JWT`
 
 ## 📌 Featured Projects
 
@@ -65,15 +65,6 @@ A full-stack task management application built to help teams organize their work
 **Key Features:** Task creation and assignment, task status tracking, team management, authentication, and dashboard-based workflow management.
 
 **Tech Stack:** React.js, Node.js, Express.js, MongoDB, JavaScript
-
----
-
-### 📞 PBX Management & Monitoring System
-A real-world telecommunications management system focused on managing and monitoring PBX operations. The project involves frontend and backend development for call management, routing configurations, access control, and integration with Asterisk-based communication systems.
-
-**Key Features:** SIP management, inbound and outbound call routing, call monitoring, call detail records, access control, IP management, and REST API integrations.
-
-**Tech Stack:** React.js, Node.js, Express.js, REST APIs, Asterisk PBX, SIP, VoIP
 
 ---
 
